@@ -117,14 +117,6 @@ To match spatial **linear** convolution with zero-padding at boundaries, we:
 
 This is exactly what `blur_demo.py` does.
 
----
-
-## How to record a working demonstration video (screen recording)
-
-You want a short demo showing:
-1) Running the script from terminal (or IDE)
-2) The printed metrics proving equivalence
-3) The generated output images in `outputs/`
 
 ### macOS (built-in)
 - Open **QuickTime Player**
@@ -132,27 +124,7 @@ You want a short demo showing:
 - Record: run `python blur_demo.py --show`
 - Stop recording, save the file.
 
-### Windows 10/11 (built-in)
-- Press **Win + G** (Xbox Game Bar)
-- Start recording
-- Run the script in terminal / show outputs folder
-- Stop recording and save.
 
-### Linux
-- Use **OBS Studio** (common) or your desktop environment’s recorder.
-- Record terminal + outputs folder.
-
-Tip: Run with `--show` to pop up figures while still saving output files:
-```bash
-python blur_demo.py --show
-```
-
----
-
-## Files for your PDF submission
-See `docs/report.md` for a ready-to-export report (you can convert it to PDF using your preferred tool, e.g., VS Code Markdown PDF extension, Typora, or pandoc).
-
----
 
 ## Notes
 - The assignment statement is included in the provided PDF: see the linked file in this chat.

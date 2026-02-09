@@ -1,0 +1,9 @@
+{
+  "input": "myphoto",
+  "ksize": 21,
+  "sigma": 3.0,
+  "max_abs_diff": 2.3314683517128287e-15,
+  "rmse": 7.111904793623527e-16,
+  "psnr_db": Infinity,
+  "note": "Spatial and Fourier results should match (up to floating-point error) because FFT version uses linear convolution via padding + cropping."
+}
