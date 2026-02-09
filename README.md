@@ -126,7 +126,4 @@ This is exactly what `blur_demo.py` does.
 
 
 
-## Notes
-- The assignment statement is included in the provided PDF: see the linked file in this chat.
-- Repo is intentionally minimal but “full-fledged”: code, documentation, reproducible outputs, and demo steps.
 # Computer--Vision--Module3
